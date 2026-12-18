@@ -1,0 +1,5 @@
+model,n_seed,mean_macro_f1,std_macro_f1,min_macro_f1,max_macro_f1,mean_accuracy,std_accuracy,min_accuracy,max_accuracy,mean_weighted_f1
+Random Forest,5,0.7223,0.0075,0.7131,0.7339,0.7303,0.0079,0.7191,0.7416,0.7283
+CNN+BiLSTM,5,0.5989,0.0647,0.5406,0.6988,0.6157,0.0518,0.5543,0.6966,0.6122
+CNN+LSTM,5,0.5809,0.0432,0.5401,0.6393,0.609,0.0437,0.5581,0.6592,0.5987
+CNN,5,0.5748,0.0245,0.5328,0.5918,0.5918,0.02,0.5655,0.6217,0.5873

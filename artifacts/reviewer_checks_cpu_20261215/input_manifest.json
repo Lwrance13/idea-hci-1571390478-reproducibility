@@ -1,0 +1,31 @@
+{
+  "hashes": {
+    "feature_columns.json": "65cff86064478f1122f8f0c05391b4962ad85f275da9ebe6cfeec8359bc3456d",
+    "phase5_train_labeled.csv": "ad478957138ebbf2032967e6b998e9f2eb7f0b3ead65732d7219ff3bb75befdc",
+    "phase5_val_labeled.csv": "267ffcff5fb9602c8e9abf02a8d499612db4c169c7b7b98502e248ac2a1cddff",
+    "phase5_test_labeled.csv": "11bd3498fbdfa7037770867c08f07009e277259d2e2eddd9b77f2ecb3836d214"
+  },
+  "python": "3.11.15",
+  "sklearn": "1.6.1",
+  "tensorflow": "2.18.1",
+  "keras": "3.15.1",
+  "numpy": "2.0.2",
+  "pandas": "2.2.3",
+  "seeds": [
+    42,
+    123,
+    7,
+    2024,
+    999
+  ],
+  "config": {
+    "input": "C:\\Users\\ASUS\\Documents\\JURNAL 2\\artifacts",
+    "schema": "C:\\Users\\ASUS\\Documents\\JURNAL 2\\backend\\phase6_best_model\\feature_columns.json",
+    "output": "C:\\Users\\ASUS\\Documents\\JURNAL 2\\artifacts\\reviewer_checks_cpu_20261215",
+    "threads": 2
+  },
+  "devices": [
+    "/physical_device:CPU:0"
+  ],
+  "deterministic_ops": true
+}

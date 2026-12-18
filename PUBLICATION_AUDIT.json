@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "new_training_fits": 0,
+  "scenarios": 8,
+  "rf_seeds": [
+    42,
+    123,
+    7,
+    2024,
+    999
+  ],
+  "all_history_observation_and_target_ids_checked": true,
+  "all_W0_predictions_match_original_archive": true,
+  "source_inventory_hashes_verified": 123,
+  "sensitivity_audit": {
+    "status": "PASS",
+    "input_hashes_verified": true,
+    "predictions_checked": 12816,
+    "metric_rows_recomputed": 288,
+    "label_distribution_rows_recomputed": 48,
+    "interval_labels_recomputed": 18592,
+    "original_target_ids_preserved": true,
+    "rf_fits": 40,
+    "all_eight_scenarios_reported": true,
+    "scooter_nonzero_intervals": {
+      "train": 23,
+      "val": 1,
+      "test": 1
+    }
+  },
+  "native_Linux_execution": false,
+  "note": "Publication preparation verification; not an independent full-paper rerun."
+}

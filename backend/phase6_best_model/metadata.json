@@ -1,0 +1,106 @@
+{
+  "best_model": "Random Forest",
+  "selection_metric": "test macro_f1",
+  "test_macro_f1": 0.7201,
+  "seed": 42,
+  "seq_len": 6,
+  "stride": 1,
+  "target_mode": "next_interval",
+  "n_features": 46,
+  "label_names": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "label_column": "density_label_encoded",
+  "scaling": "uniform StandardScaler on all features",
+  "scaler_fitted_on": "unique train intervals",
+  "class_weight": {
+    "0": 1.0069686411149825,
+    "1": 0.9649415692821369,
+    "2": 1.0303030303030303
+  },
+  "train_val_test_sequences": [
+    1734,
+    114,
+    267
+  ],
+  "metrics": {
+    "val": {
+      "accuracy": 0.7719298245614035,
+      "macro_f1": 0.5958665517489047,
+      "weighted_f1": 0.7440892011325448,
+      "per_class_f1": {
+        "low": 0.7647058823529411,
+        "medium": 0.15384615384615385,
+        "high": 0.8690476190476191
+      },
+      "per_class_precision": {
+        "low": 0.9285714285714286,
+        "medium": 0.2222222222222222,
+        "high": 0.8021978021978022
+      },
+      "per_class_recall": {
+        "low": 0.65,
+        "medium": 0.11764705882352941,
+        "high": 0.948051948051948
+      },
+      "support": {
+        "low": 20,
+        "medium": 17,
+        "high": 77
+      }
+    },
+    "test": {
+      "accuracy": 0.7303370786516854,
+      "macro_f1": 0.7200701635129277,
+      "weighted_f1": 0.7275205957502836,
+      "per_class_f1": {
+        "low": 0.810126582278481,
+        "medium": 0.6242774566473989,
+        "high": 0.7258064516129032
+      },
+      "per_class_precision": {
+        "low": 0.7868852459016393,
+        "medium": 0.6585365853658537,
+        "high": 0.7142857142857143
+      },
+      "per_class_recall": {
+        "low": 0.8347826086956521,
+        "medium": 0.5934065934065934,
+        "high": 0.7377049180327869
+      },
+      "support": {
+        "low": 115,
+        "medium": 91,
+        "high": 61
+      }
+    },
+    "train": {
+      "accuracy": 0.9826989619377162,
+      "macro_f1": 0.9827808880153538,
+      "weighted_f1": 0.9826656886503267,
+      "per_class_f1": {
+        "low": 0.979381443298969,
+        "medium": 0.9786871270247229,
+        "high": 0.9902740937223696
+      },
+      "per_class_precision": {
+        "low": 0.9661016949152542,
+        "medium": 1.0,
+        "high": 0.9824561403508771
+      },
+      "per_class_recall": {
+        "low": 0.9930313588850174,
+        "medium": 0.9582637729549248,
+        "high": 0.9982174688057041
+      },
+      "support": {
+        "low": 574,
+        "medium": 599,
+        "high": 561
+      }
+    }
+  },
+  "model_file": "model.joblib"
+}

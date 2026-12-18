@@ -1,0 +1,99 @@
+location,episode_id,start_time,end_time,n_intervals,span_min,coverage_min,duration_min,passes_filter,fail_reason,split,total_n_source_files,total_n_sessions,total_n_frames,sum_Vehicles,sum_Trucks,sum_Pedestrians,sum_Bicycles,sum_Motorcycles,sum_Scooters
+Gaitenis,Gaitenis_ep1,2020-07-16 08:40:00,2020-07-16 08:40:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),126,1,125806,0,0,86,0,0,0
+Gaitenis,Gaitenis_ep2,2020-07-17 08:40:00,2020-07-17 08:40:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),136,1,135804,0,0,93,0,0,0
+Gaitenis,Gaitenis_ep3,2020-07-20 08:40:00,2020-07-20 08:40:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),154,1,153805,0,0,148,0,0,0
+Gaitenis,Gaitenis_ep4,2020-07-21 08:30:00,2020-07-21 08:30:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),162,1,161796,0,0,121,0,0,0
+Gaitenis,Gaitenis_ep5,2020-07-22 08:30:00,2020-07-22 08:30:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),47,1,46110,0,0,75,0,0,0
+Gaitenis,Gaitenis_ep6,2020-07-23 08:35:00,2020-07-23 08:35:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),45,1,45000,0,0,70,0,0,0
+Gaitenis,Gaitenis_ep7,2020-07-27 08:50:00,2020-07-27 08:55:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),104,2,51731,0,0,78,0,0,0
+Gaitenis,Gaitenis_ep8,2020-07-28 09:00:00,2020-07-28 09:00:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),29,1,28810,0,0,44,0,0,0
+Gaitenis,Gaitenis_ep9,2020-07-29 09:15:00,2020-07-29 09:20:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),24,2,11956,0,0,14,0,0,0
+Mapuche,Mapuche_ep1,2019-04-02 14:10:00,2019-04-02 14:15:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),94,2,46777,1746,192,0,1,3,1
+Mapuche,Mapuche_ep2,2019-04-02 19:30:00,2019-04-02 19:30:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),47,1,46769,1006,62,0,1,6,0
+Mapuche,Mapuche_ep3,2019-04-02 21:45:00,2019-04-02 21:50:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),20,2,10000,0,4,0,0,0,0
+Mapuche,Mapuche_ep4,2019-04-22 10:30:00,2019-04-22 12:35:00,6,125.0,130.0,125.0,True,,train,234,6,115965,0,122,0,5,46,0
+Mapuche,Mapuche_ep5,2019-04-23 02:25:00,2019-04-23 02:30:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),52,2,26000,25,5,0,0,0,0
+Mapuche,Mapuche_ep6,2019-04-23 03:45:00,2019-04-23 03:45:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),67,1,66623,134,60,0,0,1,0
+Mapuche,Mapuche_ep7,2019-04-23 05:40:00,2019-04-23 05:40:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),77,1,76678,1118,167,0,4,8,0
+Mapuche,Mapuche_ep8,2019-04-23 07:30:00,2019-04-23 07:35:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),104,2,52000,1834,177,0,1,16,0
+Mapuche,Mapuche_ep9,2019-04-24 00:05:00,2019-04-24 03:40:00,10,215.0,220.0,215.0,True,,train,162,10,92350,186,38,0,0,3,0
+Mapuche,Mapuche_ep10,2019-04-24 13:05:00,2019-04-24 13:10:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),4,4,1904,0,12,0,0,0,0
+Mapuche,Mapuche_ep11,2019-04-25 00:40:00,2019-04-25 09:40:00,53,540.0,545.0,540.0,True,,train,447,56,371804,1659,657,0,11,42,0
+Mapuche,Mapuche_ep12,2019-04-27 12:05:00,2019-04-27 13:35:00,12,90.0,95.0,90.0,True,,train,106,12,69120,0,88,0,2,38,0
+Mapuche,Mapuche_ep13,2019-04-28 11:55:00,2019-04-28 12:00:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),14,2,6733,0,4,0,0,1,0
+Mapuche,Mapuche_ep14,2019-04-29 07:50:00,2019-04-29 16:20:00,88,510.0,515.0,510.0,True,,val,455,88,331940,1127,1420,0,6,73,0
+Mapuche,Mapuche_ep15,2019-04-30 10:10:00,2019-04-30 15:10:00,49,300.0,305.0,300.0,True,,test,248,49,164825,957,689,0,2,59,0
+Mapuche,Mapuche_ep16,2019-05-01 08:00:00,2019-05-01 08:15:00,4,15.0,20.0,15.0,False,durasi & interval kurang,(gagal filter),20,4,15000,281,22,0,1,6,0
+Mapuche,Mapuche_ep17,2019-05-01 23:25:00,2019-05-01 23:25:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),2,1,2000,12,0,0,0,0,0
+Preili,Preili_ep1,2019-05-30 09:20:00,2019-05-30 09:20:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),1,1,207,3,0,0,0,0,0
+Preili,Preili_ep2,2019-05-30 10:25:00,2019-05-30 11:05:00,6,40.0,45.0,40.0,False,durasi kurang,(gagal filter),6,6,1388,16,2,0,0,0,0
+Preili,Preili_ep3,2019-05-30 16:05:00,2019-05-30 16:20:00,3,15.0,20.0,15.0,False,durasi & interval kurang,(gagal filter),3,3,628,10,0,0,0,0,0
+Preili,Preili_ep4,2019-05-30 17:30:00,2019-05-30 23:20:00,30,350.0,355.0,350.0,True,,train,30,30,8079,60,4,0,1,0,0
+Preili,Preili_ep5,2019-05-31 04:50:00,2019-05-31 09:20:00,22,270.0,275.0,270.0,True,,train,22,22,6195,52,12,0,1,0,0
+Preili,Preili_ep6,2019-06-09 20:10:00,2019-06-09 22:45:00,18,155.0,160.0,155.0,True,,val,20,18,2886,20,3,0,0,1,0
+Preili,Preili_ep7,2019-06-10 05:55:00,2019-06-10 09:10:00,19,195.0,200.0,195.0,True,,test,19,19,5625,47,12,0,0,1,0
+Preili,Preili_ep8,2019-12-01 08:05:00,2019-12-01 08:05:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),2,1,2000,15,2,0,0,0,0
+Roja - Autoosta,Roja - Autoosta_ep1,2019-04-30 13:00:00,2019-04-30 14:10:00,14,70.0,75.0,70.0,True,,train,86,14,85179,228,14,14,15,0,0
+Roja - Autoosta,Roja - Autoosta_ep2,2019-05-01 00:00:00,2019-05-01 00:00:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),1,1,432,1,0,0,0,0,0
+Roja - Autoosta,Roja - Autoosta_ep3,2019-05-01 10:10:00,2019-05-01 20:55:00,123,645.0,650.0,645.0,True,,train,675,125,654276,1342,97,122,94,23,3
+Roja - Autoosta,Roja - Autoosta_ep4,2019-05-02 05:55:00,2019-05-02 07:10:00,15,75.0,80.0,75.0,True,,train,73,16,69151,36,5,1,3,0,0
+Roja - Autoosta,Roja - Autoosta_ep5,2019-05-02 11:05:00,2019-05-02 14:00:00,33,175.0,180.0,175.0,True,,train,172,35,174369,465,32,22,6,0,0
+Roja - Autoosta,Roja - Autoosta_ep6,2019-05-21 15:05:00,2019-05-26 08:25:00,1187,6800.0,6805.0,6800.0,True,,train,6185,1213,5880036,10846,517,1812,787,89,20
+Roja - Autoosta,Roja - Autoosta_ep7,2019-05-26 09:45:00,2019-05-26 14:20:00,49,275.0,280.0,275.0,True,,train,295,50,270087,563,17,13,19,9,0
+Roja - Autoosta,Roja - Autoosta_ep8,2019-05-26 16:30:00,2019-05-26 17:25:00,12,55.0,60.0,55.0,False,durasi kurang,(gagal filter),72,12,69016,125,2,6,4,0,0
+Roja - Autoosta,Roja - Autoosta_ep9,2019-05-26 19:35:00,2019-05-27 05:50:00,104,615.0,620.0,615.0,True,,train,517,109,506438,211,5,8,2,0,0
+Roja - Autoosta,Roja - Autoosta_ep10,2019-05-27 13:35:00,2019-05-27 15:10:00,19,95.0,100.0,95.0,True,,train,128,19,104537,190,14,13,10,0,0
+Roja - Autoosta,Roja - Autoosta_ep11,2019-05-27 16:35:00,2019-05-27 18:05:00,11,90.0,95.0,90.0,True,,train,56,11,50231,108,1,2,3,1,0
+Roja - Autoosta,Roja - Autoosta_ep12,2019-05-27 19:20:00,2019-05-27 20:40:00,10,80.0,85.0,80.0,True,,train,45,10,41694,49,0,7,8,0,0
+Roja - Autoosta,Roja - Autoosta_ep13,2019-05-27 22:35:00,2019-05-28 04:15:00,48,340.0,345.0,340.0,True,,train,110,49,97245,22,1,0,0,0,0
+Roja - Autoosta,Roja - Autoosta_ep14,2019-05-28 06:30:00,2019-05-28 08:15:00,22,105.0,110.0,105.0,True,,train,152,22,126652,187,9,7,7,1,1
+Roja - Autoosta,Roja - Autoosta_ep15,2019-05-28 10:50:00,2019-05-28 12:05:00,16,75.0,80.0,75.0,True,,train,104,17,76696,211,17,14,12,3,0
+Roja - Autoosta,Roja - Autoosta_ep16,2019-05-28 13:35:00,2019-05-28 14:20:00,10,45.0,50.0,45.0,False,durasi kurang,(gagal filter),62,10,49981,111,7,4,1,0,0
+Roja - Autoosta,Roja - Autoosta_ep17,2019-05-28 16:10:00,2019-05-28 17:15:00,14,65.0,70.0,65.0,True,,train,92,14,75794,145,8,4,6,0,0
+Roja - Autoosta,Roja - Autoosta_ep18,2019-05-28 19:35:00,2019-05-28 20:20:00,9,45.0,50.0,45.0,False,durasi kurang,(gagal filter),52,9,51927,46,3,0,0,0,0
+Roja - Autoosta,Roja - Autoosta_ep19,2019-05-28 22:00:00,2019-05-29 04:35:00,53,395.0,400.0,395.0,True,,train,94,54,78438,37,1,1,0,0,0
+Roja - Autoosta,Roja - Autoosta_ep20,2019-05-29 06:05:00,2019-05-29 07:00:00,10,55.0,60.0,55.0,False,durasi kurang,(gagal filter),63,10,58652,33,4,2,1,0,2
+Roja - Autoosta,Roja - Autoosta_ep21,2019-05-29 09:35:00,2019-05-29 10:55:00,15,80.0,85.0,80.0,True,,train,99,15,95523,215,15,20,22,0,0
+Roja - Autoosta,Roja - Autoosta_ep22,2019-05-29 12:55:00,2019-05-29 13:20:00,4,25.0,30.0,25.0,False,durasi & interval kurang,(gagal filter),26,4,35168,84,4,1,8,0,0
+Roja - Autoosta,Roja - Autoosta_ep23,2019-05-30 02:00:00,2019-05-30 03:30:00,8,90.0,95.0,90.0,True,,val,18,9,12497,1,1,0,0,0,0
+Roja - Autoosta,Roja - Autoosta_ep24,2019-05-30 05:45:00,2019-05-30 06:05:00,3,20.0,25.0,20.0,False,durasi & interval kurang,(gagal filter),15,3,21177,3,0,0,0,0,0
+Roja - Autoosta,Roja - Autoosta_ep25,2019-05-30 07:45:00,2019-05-30 08:35:00,9,50.0,55.0,50.0,False,durasi kurang,(gagal filter),50,9,51127,109,8,6,7,0,0
+Roja - Autoosta,Roja - Autoosta_ep26,2019-05-30 10:25:00,2019-05-30 11:55:00,14,90.0,95.0,90.0,True,,val,85,14,87015,192,11,23,12,1,0
+Roja - Autoosta,Roja - Autoosta_ep27,2019-05-30 14:35:00,2019-05-30 15:20:00,7,45.0,50.0,45.0,False,durasi kurang,(gagal filter),41,7,48648,85,6,14,5,0,0
+Roja - Autoosta,Roja - Autoosta_ep28,2019-05-30 17:25:00,2019-05-30 19:00:00,16,95.0,100.0,95.0,True,,val,94,16,105732,173,21,6,14,1,1
+Roja - Autoosta,Roja - Autoosta_ep29,2019-05-30 20:35:00,2019-05-30 20:35:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),3,1,4330,5,0,0,0,2,0
+Roja - Autoosta,Roja - Autoosta_ep30,2019-05-30 21:50:00,2019-05-30 22:15:00,6,25.0,30.0,25.0,False,durasi kurang,(gagal filter),14,6,9523,17,0,0,2,0,0
+Roja - Autoosta,Roja - Autoosta_ep31,2019-05-31 00:30:00,2019-05-31 04:05:00,37,215.0,220.0,215.0,True,,test,87,37,67976,7,0,0,0,0,0
+Roja - Autoosta,Roja - Autoosta_ep32,2019-05-31 06:20:00,2019-05-31 06:40:00,5,20.0,25.0,20.0,False,durasi kurang,(gagal filter),26,5,22740,19,2,0,2,0,0
+Roja - Autoosta,Roja - Autoosta_ep33,2019-06-25 00:00:00,2019-06-25 03:25:00,24,205.0,210.0,205.0,True,,test,24,24,17206,25,0,0,1,0,0
+Roja - Autoosta,Roja - Autoosta_ep34,2019-06-25 10:20:00,2019-06-25 11:15:00,9,55.0,60.0,55.0,False,durasi kurang,(gagal filter),90,9,67850,174,6,0,8,2,0
+Roja - Autoosta,Roja - Autoosta_ep35,2019-12-01 08:00:00,2019-12-01 20:00:00,17,720.0,725.0,720.0,True,,test,724,17,554586,1051,20,63,15,0,0
+Roja - Autoosta,Roja - Autoosta_ep36,2019-12-02 08:50:00,2019-12-02 11:25:00,6,155.0,160.0,155.0,True,,test,301,6,192324,391,12,4,2,0,0
+Roja - Maxima,Roja - Maxima_ep1,2019-06-07 02:00:00,2019-06-07 02:00:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),261,1,391370,844,60,185,64,18,0
+Roja - Maxima,Roja - Maxima_ep2,2019-06-07 12:10:00,2019-06-07 12:15:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),484,2,362385,1084,47,297,123,19,1
+Roja - Maxima,Roja - Maxima_ep3,2019-06-07 22:25:00,2019-06-07 22:25:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),74,1,110487,139,3,23,16,1,1
+Roja - Maxima,Roja - Maxima_ep4,2019-06-08 08:35:00,2019-06-08 08:40:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),521,2,390867,1220,13,341,100,19,2
+Roja - Maxima,Roja - Maxima_ep5,2019-06-08 18:45:00,2019-06-08 18:50:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),424,2,317844,557,3,96,33,6,2
+Roja - Maxima,Roja - Maxima_ep6,2019-06-09 05:00:00,2019-06-09 05:00:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),314,1,470843,561,6,107,44,8,1
+Roja - Maxima,Roja - Maxima_ep7,2019-06-09 15:10:00,2019-06-09 15:15:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),605,2,453397,1041,10,188,72,34,1
+Roja - Maxima,Roja - Maxima_ep8,2019-06-10 01:25:00,2019-06-10 01:25:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),1,1,501,0,0,0,0,0,0
+Roja - Maxima,Roja - Maxima_ep9,2019-06-10 11:35:00,2019-06-10 11:40:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),594,2,445500,931,44,159,124,20,1
+Roja - Maxima,Roja - Maxima_ep10,2019-06-10 21:50:00,2019-06-10 21:50:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),68,1,101597,47,1,11,16,3,0
+Roja - Maxima,Roja - Maxima_ep11,2019-06-11 08:00:00,2019-06-11 08:00:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),241,1,361410,693,54,100,59,5,1
+Roja - Maxima,Roja - Maxima_ep12,2019-06-11 18:10:00,2019-06-11 18:15:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),458,2,343340,368,8,37,18,1,0
+Roja - Maxima,Roja - Maxima_ep13,2019-06-26 12:05:00,2019-06-26 12:05:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),5,1,5582,19,0,6,1,0,0
+Roja - Maxima,Roja - Maxima_ep14,2019-09-10 14:00:00,2019-09-11 07:00:00,157,1020.0,1025.0,1020.0,True,,test,981,259,900420,921,40,117,93,16,1
+Roja - Maxima,Roja - Maxima_ep15,2019-12-01 08:00:00,2019-12-01 08:00:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),82,1,81499,68,0,23,5,0,0
+Roja - Maxima,Roja - Maxima_ep16,2019-12-01 10:00:00,2019-12-01 10:00:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),141,1,140910,213,1,94,11,0,0
+Roja - Maxima,Roja - Maxima_ep17,2019-12-01 12:00:00,2019-12-01 12:00:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),239,1,239000,426,1,184,8,0,2
+Roja - Maxima,Roja - Maxima_ep18,2019-12-01 15:00:00,2019-12-01 15:00:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),201,1,200805,284,3,90,8,0,0
+Roja - Maxima,Roja - Maxima_ep19,2019-12-01 17:55:00,2019-12-01 18:00:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),202,2,100496,122,5,13,4,0,0
+Roja - Maxima,Roja - Maxima_ep20,2019-12-02 07:45:00,2019-12-02 07:45:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),121,1,120250,170,10,20,3,1,0
+Roja - Maxima,Roja - Maxima_ep21,2019-12-02 09:25:00,2019-12-02 09:25:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),193,1,192349,279,9,66,7,0,0
+VK,VK_ep1,2019-09-12 16:35:00,2019-09-12 16:35:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),22,2,19836,0,0,43,0,0,0
+VK,VK_ep2,2019-09-12 20:30:00,2019-09-12 20:55:00,3,25.0,30.0,25.0,False,durasi & interval kurang,(gagal filter),56,3,35495,6,0,83,1,0,0
+VK,VK_ep3,2019-09-13 14:15:00,2019-09-13 14:15:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),3,1,2587,2,0,2,0,0,0
+VK,VK_ep4,2019-09-13 15:30:00,2019-09-13 16:00:00,3,30.0,35.0,30.0,False,durasi & interval kurang,(gagal filter),16,3,14922,8,0,11,1,0,0
+VK,VK_ep5,2019-09-15 09:05:00,2019-09-15 09:05:00,1,0.0,5.0,0.0,False,durasi & interval kurang,(gagal filter),1,1,711,1,0,0,0,0,0
+VK,VK_ep6,2019-09-15 10:50:00,2019-09-15 10:55:00,2,5.0,10.0,5.0,False,durasi & interval kurang,(gagal filter),6,2,2583,1,0,4,0,0,0
+VK,VK_ep7,2019-09-16 07:10:00,2019-09-16 08:15:00,5,65.0,70.0,65.0,True,,test,100,6,97657,18,0,188,2,0,0

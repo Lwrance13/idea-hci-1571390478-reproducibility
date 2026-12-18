@@ -1,0 +1,115 @@
+episode_id,target_time,location,observed_label,target_label,gap_minutes,transition
+Mapuche_ep14,2019-04-29 08:25:00,Mapuche,2,0,5.0,True
+Mapuche_ep14,2019-04-29 08:30:00,Mapuche,0,2,5.0,True
+Mapuche_ep14,2019-04-29 08:35:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 08:45:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 08:50:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 08:55:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 09:00:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 09:05:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 09:15:00,Mapuche,2,1,10.0,True
+Mapuche_ep14,2019-04-29 09:20:00,Mapuche,1,0,5.0,True
+Mapuche_ep14,2019-04-29 09:35:00,Mapuche,0,2,15.0,True
+Mapuche_ep14,2019-04-29 09:45:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 09:55:00,Mapuche,2,1,10.0,True
+Mapuche_ep14,2019-04-29 10:00:00,Mapuche,1,2,5.0,True
+Mapuche_ep14,2019-04-29 10:05:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 10:15:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 10:20:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 10:25:00,Mapuche,2,1,5.0,True
+Mapuche_ep14,2019-04-29 10:30:00,Mapuche,1,2,5.0,True
+Mapuche_ep14,2019-04-29 10:35:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 10:40:00,Mapuche,2,0,5.0,True
+Mapuche_ep14,2019-04-29 10:45:00,Mapuche,0,2,5.0,True
+Mapuche_ep14,2019-04-29 10:50:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 11:00:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 11:05:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 11:15:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 11:20:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 11:25:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 11:30:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 11:35:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 11:40:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 11:45:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 11:50:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 12:00:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 12:05:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 12:15:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 12:20:00,Mapuche,2,1,5.0,True
+Mapuche_ep14,2019-04-29 12:25:00,Mapuche,1,2,5.0,True
+Mapuche_ep14,2019-04-29 12:30:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 12:35:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 12:40:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 12:45:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 12:50:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 12:55:00,Mapuche,2,1,5.0,True
+Mapuche_ep14,2019-04-29 13:00:00,Mapuche,1,2,5.0,True
+Mapuche_ep14,2019-04-29 13:05:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 13:15:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 13:20:00,Mapuche,2,1,5.0,True
+Mapuche_ep14,2019-04-29 13:25:00,Mapuche,1,2,5.0,True
+Mapuche_ep14,2019-04-29 13:30:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 13:35:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 13:40:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 13:45:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 13:50:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 13:55:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 14:00:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 14:05:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 14:10:00,Mapuche,2,1,5.0,True
+Mapuche_ep14,2019-04-29 14:15:00,Mapuche,1,2,5.0,True
+Mapuche_ep14,2019-04-29 14:25:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 14:30:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 14:35:00,Mapuche,2,1,5.0,True
+Mapuche_ep14,2019-04-29 14:40:00,Mapuche,1,2,5.0,True
+Mapuche_ep14,2019-04-29 14:45:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 14:50:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 14:55:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 15:00:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 15:05:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 15:10:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 15:15:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 15:20:00,Mapuche,2,0,5.0,True
+Mapuche_ep14,2019-04-29 15:25:00,Mapuche,0,2,5.0,True
+Mapuche_ep14,2019-04-29 15:30:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 15:40:00,Mapuche,2,2,10.0,False
+Mapuche_ep14,2019-04-29 15:45:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 15:50:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 15:55:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 16:00:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 16:05:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 16:10:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 16:15:00,Mapuche,2,2,5.0,False
+Mapuche_ep14,2019-04-29 16:20:00,Mapuche,2,2,5.0,False
+Preili_ep6,2019-06-09 21:15:00,Preili,0,0,35.0,False
+Preili_ep6,2019-06-09 21:20:00,Preili,0,0,5.0,False
+Preili_ep6,2019-06-09 21:25:00,Preili,0,0,5.0,False
+Preili_ep6,2019-06-09 21:35:00,Preili,0,0,10.0,False
+Preili_ep6,2019-06-09 21:40:00,Preili,0,0,5.0,False
+Preili_ep6,2019-06-09 21:55:00,Preili,0,0,15.0,False
+Preili_ep6,2019-06-09 22:00:00,Preili,0,0,5.0,False
+Preili_ep6,2019-06-09 22:20:00,Preili,0,0,20.0,False
+Preili_ep6,2019-06-09 22:25:00,Preili,0,0,5.0,False
+Preili_ep6,2019-06-09 22:35:00,Preili,0,1,10.0,True
+Preili_ep6,2019-06-09 22:40:00,Preili,1,0,5.0,True
+Preili_ep6,2019-06-09 22:45:00,Preili,0,0,5.0,False
+Roja - Autoosta_ep23,2019-05-30 03:25:00,Roja - Autoosta,0,0,5.0,False
+Roja - Autoosta_ep23,2019-05-30 03:30:00,Roja - Autoosta,0,0,5.0,False
+Roja - Autoosta_ep26,2019-05-30 11:05:00,Roja - Autoosta,2,2,10.0,False
+Roja - Autoosta_ep26,2019-05-30 11:10:00,Roja - Autoosta,2,0,5.0,True
+Roja - Autoosta_ep26,2019-05-30 11:15:00,Roja - Autoosta,0,2,5.0,True
+Roja - Autoosta_ep26,2019-05-30 11:25:00,Roja - Autoosta,2,1,10.0,True
+Roja - Autoosta_ep26,2019-05-30 11:30:00,Roja - Autoosta,1,1,5.0,False
+Roja - Autoosta_ep26,2019-05-30 11:35:00,Roja - Autoosta,1,2,5.0,True
+Roja - Autoosta_ep26,2019-05-30 11:45:00,Roja - Autoosta,2,2,10.0,False
+Roja - Autoosta_ep26,2019-05-30 11:55:00,Roja - Autoosta,2,1,10.0,True
+Roja - Autoosta_ep28,2019-05-30 18:15:00,Roja - Autoosta,2,2,10.0,False
+Roja - Autoosta_ep28,2019-05-30 18:20:00,Roja - Autoosta,2,2,5.0,False
+Roja - Autoosta_ep28,2019-05-30 18:25:00,Roja - Autoosta,2,1,5.0,True
+Roja - Autoosta_ep28,2019-05-30 18:30:00,Roja - Autoosta,1,1,5.0,False
+Roja - Autoosta_ep28,2019-05-30 18:35:00,Roja - Autoosta,1,2,5.0,True
+Roja - Autoosta_ep28,2019-05-30 18:40:00,Roja - Autoosta,2,1,5.0,True
+Roja - Autoosta_ep28,2019-05-30 18:45:00,Roja - Autoosta,1,1,5.0,False
+Roja - Autoosta_ep28,2019-05-30 18:50:00,Roja - Autoosta,1,1,5.0,False
+Roja - Autoosta_ep28,2019-05-30 18:55:00,Roja - Autoosta,1,0,5.0,True
+Roja - Autoosta_ep28,2019-05-30 19:00:00,Roja - Autoosta,0,0,5.0,False

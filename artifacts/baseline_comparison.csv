@@ -1,0 +1,10 @@
+arm,macro_f1,accuracy
+persistence_overall,0.7122,0.7191
+majority_train_medium,0.1695,0.3408
+stratified_random_prior,0.3281,
+RF_seed42,0.7201,0.7303
+RF_mean_5seed,0.7223,0.7303
+persistence_RojaAutoosta,0.5654,
+persistence_Mapuche,0.5984,
+persistence_Preili,0.3158,
+persistence_RojaMaxima,0.5876,

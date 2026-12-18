@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "input_hashes_verified": true,
+  "predictions_checked": 12816,
+  "metric_rows_recomputed": 288,
+  "label_distribution_rows_recomputed": 48,
+  "interval_labels_recomputed": 18592,
+  "original_target_ids_preserved": true,
+  "rf_fits": 40,
+  "all_eight_scenarios_reported": true,
+  "scooter_nonzero_intervals": {
+    "train": 23,
+    "val": 1,
+    "test": 1
+  }
+}

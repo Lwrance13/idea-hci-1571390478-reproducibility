@@ -1,0 +1,21 @@
+# AVDL Traffic Density API — dependensi minimal
+# Versi dipatok agar hasil reproducible.
+#
+# PENTING: scikit-learn dipatok 1.6.1 — versi yang TERKONFIRMASI dipakai di Kaggle
+# saat model di-pickle. Jangan diubah tanpa memeriksa ulang di notebook Kaggle:
+#     import sklearn; print(sklearn.__version__)
+# Versi yang berbeda bisa menolak unpickle atau memberi peringatan ketidakcocokan.
+fastapi==0.115.6
+uvicorn==0.34.0
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.4.2
+numpy==2.1.3
+pydantic==2.10.4
+# Hanya untuk membaca backend/.env saat pengembangan lokal. Import-nya opsional di
+# main.py, jadi server tetap jalan tanpa paket ini asalkan API_KEY diset lewat
+# environment variables platform hosting.
+python-dotenv==1.0.1
+# Adapter ASGI -> WSGI untuk PythonAnywhere, yang hanya menjalankan WSGI.
+# Dipakai oleh wsgi.py; tidak diperlukan kalau dijalankan lewat uvicorn.
+a2wsgi==1.10.10

@@ -1,0 +1,90 @@
+{
+  "input_and_code_sha256": {
+    "backend\\phase6_best_model\\feature_columns.json": "65cff86064478f1122f8f0c05391b4962ad85f275da9ebe6cfeec8359bc3456d",
+    "artifacts\\phase5_train_labeled.csv": "ad478957138ebbf2032967e6b998e9f2eb7f0b3ead65732d7219ff3bb75befdc",
+    "artifacts\\phase5_val_labeled.csv": "267ffcff5fb9602c8e9abf02a8d499612db4c169c7b7b98502e248ac2a1cddff",
+    "artifacts\\phase5_test_labeled.csv": "11bd3498fbdfa7037770867c08f07009e277259d2e2eddd9b77f2ecb3836d214",
+    "artifacts\\phase6_rf_multiseed.csv": "53061559eb58558a07d4a5b6d3efcc1a72c24e7f18c81bc55fd481721f1956ed",
+    "artifacts\\reviewer_checks_cpu_20261215\\rf_and_persistence_predictions.csv": "0432f8d37066aba9c777370810e49a463193ac7e8814990a71107b487f530154",
+    "artifacts\\reviewer_checks_cpu_20261215\\test_sequence_ids.csv": "0cd6fba310d17f7b661aab27c2a04564b2858461c005e516bd0adab6de28f16f",
+    "artifacts\\reviewer_checks_cpu_20261215\\validation_sequence_ids.csv": "711d1d6347914669f3f24fd823385463b05a578de1e95636f95f3ad9fcb657b5",
+    "artifacts\\phase5_thresholds.json": "1a884af8309f23f40bce76e4c01ae71d94eea3ef5ce89eb8d7377bdc1400f088",
+    "weight_sensitivity.py": "45e63a426a236c9d458ab1aa1ef846d1a15648284afad1bc38bd4de31aa2b92a"
+  },
+  "python": "3.11.15",
+  "numpy": "2.0.2",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "seeds": [
+    42,
+    123,
+    7,
+    2024,
+    999
+  ],
+  "scenarios": {
+    "W0": [
+      1.0,
+      2.0,
+      0.5,
+      0.4
+    ],
+    "W1": [
+      1.0,
+      1.6,
+      0.5,
+      0.4
+    ],
+    "W2": [
+      1.0,
+      2.4,
+      0.5,
+      0.4
+    ],
+    "W3": [
+      1.0,
+      2.0,
+      0.4,
+      0.4
+    ],
+    "W4": [
+      1.0,
+      2.0,
+      0.6,
+      0.4
+    ],
+    "W5": [
+      1.0,
+      2.0,
+      0.5,
+      0.32
+    ],
+    "W6": [
+      1.0,
+      2.0,
+      0.5,
+      0.48
+    ],
+    "W7": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "percentiles": [
+    33,
+    67
+  ],
+  "execution": "user-approved local CPU, at most two threads; no GPU or neural fits",
+  "target": "next recorded interval; original episode-local six-input eligibility",
+  "rf": {
+    "n_estimators": 300,
+    "min_samples_leaf": 2,
+    "max_depth": null,
+    "class_weight": "balanced",
+    "n_jobs": 2,
+    "feature_dtype": "float32",
+    "scaling": false
+  }
+}

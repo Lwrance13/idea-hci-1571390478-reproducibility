@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "models": [
+    "CNN",
+    "CNN_LSTM",
+    "CNN_BiLSTM"
+  ],
+  "predictions_identical": true,
+  "no_training": true
+}

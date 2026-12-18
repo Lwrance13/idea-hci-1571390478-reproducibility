@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-15T12:11:37.051500+00:00",
+  "execution": "local CPU; user-approved; exploratory post-review",
+  "selection_protocol": "9 candidate fits on validation only; lock all choices before neural test scoring; 5 matched seeds for selected and default CPU arms",
+  "resource_limits": {
+    "threads": 2,
+    "gpu": false
+  },
+  "code_sha256": {
+    "run_reviewer_checks.py": "d2ea6b319eea01a99cd9e7c1528d18904e0ddadf73f741a6df192203de92b5c9",
+    "build_notebook_reviewer_checks.py": "366811fb1d9f6bb5e76c6400595cb1b82b2d8f1da2bd698e994bcbeab0618ba2"
+  },
+  "completed_utc": "2026-12-15T12:19:34.721074+00:00"
+}

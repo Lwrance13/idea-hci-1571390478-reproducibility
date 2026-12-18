@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "thresholds": [
+    2.5,
+    12.0
+  ],
+  "original_labels_and_float32_inputs_match": true,
+  "archived_sample_identities_match": true,
+  "all_five_seed_predictions_match": true,
+  "macro_f1": [
+    0.7200701635129277,
+    0.7338919063056993,
+    0.7130648401034666,
+    0.722688152353049,
+    0.7217878304691038
+  ],
+  "mean": 0.7223005785488492,
+  "sample_sd": 0.00750076027942654,
+  "persistence": 0.7121952521470926
+}

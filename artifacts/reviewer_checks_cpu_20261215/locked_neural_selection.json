@@ -1,0 +1,31 @@
+{
+  "grid": [
+    {
+      "filters": 64,
+      "units": 32,
+      "dropout": 0.3,
+      "lr": 0.001
+    },
+    {
+      "filters": 32,
+      "units": 16,
+      "dropout": 0.3,
+      "lr": 0.001
+    },
+    {
+      "filters": 64,
+      "units": 32,
+      "dropout": 0.3,
+      "lr": 0.0003
+    }
+  ],
+  "chosen": {
+    "CNN": 2,
+    "CNN_LSTM": 2,
+    "CNN_BiLSTM": 2
+  },
+  "selection": "validation macro-F1, seed42, fixed 3 classes",
+  "maximum_epochs": 100,
+  "patience": 10,
+  "warning": "Small validation set remains; this is bounded sensitivity, not exhaustive tuning."
+}

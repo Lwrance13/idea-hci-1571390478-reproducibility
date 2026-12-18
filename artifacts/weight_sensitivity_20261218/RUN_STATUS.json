@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-18T15:36:46.721424+00:00",
+  "rf_fits": 40,
+  "persistence_evaluations": 8,
+  "W0_gate": "PASS",
+  "input_hashes_unchanged": true,
+  "completed_utc": "2026-12-18T15:37:54.575779+00:00"
+}

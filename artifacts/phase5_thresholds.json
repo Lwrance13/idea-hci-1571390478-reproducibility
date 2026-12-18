@@ -1,0 +1,42 @@
+{
+  "score_column": "density_score",
+  "percentiles": [
+    33,
+    67
+  ],
+  "thresholds": [
+    2.5,
+    12.0
+  ],
+  "label_names": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "label_encoding": {
+    "low": 0,
+    "medium": 1,
+    "high": 2
+  },
+  "fitted_on": "train split only",
+  "n_train_rows": 1866,
+  "train_zero_share": 0.15487674169346194,
+  "degenerate_thresholds": false,
+  "class_counts": {
+    "train": {
+      "low": 617,
+      "medium": 640,
+      "high": 609
+    },
+    "val": {
+      "low": 31,
+      "medium": 22,
+      "high": 91
+    },
+    "test": {
+      "low": 132,
+      "medium": 101,
+      "high": 81
+    }
+  }
+}

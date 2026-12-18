@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "prediction_groups": 41,
+  "test_predictions": 10947,
+  "subgroup_metric_rows_recomputed": 246,
+  "validation_candidates_recomputed": 9,
+  "validation_selection_matches_locked_choices": true,
+  "selected": {
+    "CNN": 2,
+    "CNN_LSTM": 2,
+    "CNN_BiLSTM": 2
+  },
+  "rf_baseline_reproduction": {
+    "seeds": [
+      42,
+      123,
+      7,
+      2024,
+      999
+    ],
+    "macro_f1": [
+      0.7200701635129277,
+      0.7338919063056993,
+      0.7130648401034666,
+      0.722688152353049,
+      0.7217878304691038
+    ],
+    "mean": 0.7223005785488492,
+    "sample_sd": 0.00750076027942654,
+    "status": "PASS"
+  },
+  "bookkeeping_ablation": {
+    "delta_mean": -0.015120736836746706,
+    "delta_sample_sd": 0.014188758326370482,
+    "wins_over_full": 1,
+    "runs": 5
+  },
+  "all_input_hashes_unchanged": true,
+  "n_test_episodes": 6,
+  "test_subsets": {
+    "all": 267,
+    "exact_5_min": 214,
+    "other_horizons": 53,
+    "transition": 75,
+    "stable": 192,
+    "transition_exact_5_min": 62
+  },
+  "uncertainty_note": "SD is between seeds, not an independent sampling confidence interval."
+}

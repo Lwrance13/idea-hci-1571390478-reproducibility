@@ -1,0 +1,804 @@
+{
+  "model": {
+    "type": "RandomForestClassifier",
+    "n_features": 46,
+    "classes": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "seq_len": 6,
+    "target_mode": "next_interval",
+    "reported_test_macro_f1": 0.7223,
+    "reconstructed_test_macro_f1": 0.7200701635129277,
+    "reconstructed_test_accuracy": 0.7303370786516854,
+    "seed": 42
+  },
+  "shap": {
+    "explainer": "TreeExplainer",
+    "n_test_instances": 267,
+    "base_values": [
+      0.33332866068111944,
+      0.3331099794202642,
+      0.33356135989861685
+    ],
+    "additivity_max_error": 4.6629367034256575e-15
+  },
+  "top_features": [
+    {
+      "feature": "total_count_roll3_mean",
+      "mean_abs_shap": 0.04611423615563668,
+      "share_pct": 12.32,
+      "group": "traffic_signal",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.0636157345041863,
+          "mean_signed_shap": 0.02539138500086616,
+          "pearson_r_value_vs_shap": -0.5380606682606511
+        },
+        "medium": {
+          "mean_abs_shap": 0.01909021400943106,
+          "mean_signed_shap": -0.008146608085917896,
+          "pearson_r_value_vs_shap": 0.11700659240226294
+        },
+        "high": {
+          "mean_abs_shap": 0.055636759953292696,
+          "mean_signed_shap": -0.017244776914947278,
+          "pearson_r_value_vs_shap": 0.5805625766496884
+        }
+      }
+    },
+    {
+      "feature": "total_count_lag2",
+      "mean_abs_shap": 0.04336289389659579,
+      "share_pct": 11.59,
+      "group": "traffic_signal",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.054791603770625114,
+          "mean_signed_shap": 0.015950514758949704,
+          "pearson_r_value_vs_shap": -0.4740807170445336
+        },
+        "medium": {
+          "mean_abs_shap": 0.026184947048558973,
+          "mean_signed_shap": -0.0012462045975629513,
+          "pearson_r_value_vs_shap": -0.07147934830645791
+        },
+        "high": {
+          "mean_abs_shap": 0.049112130870603295,
+          "mean_signed_shap": -0.014704310161386184,
+          "pearson_r_value_vs_shap": 0.577066794516069
+        }
+      }
+    },
+    {
+      "feature": "Vehicles_lag2",
+      "mean_abs_shap": 0.042510485628756776,
+      "share_pct": 11.36,
+      "group": "traffic_signal",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.0555412425026418,
+          "mean_signed_shap": 0.025376739518021392,
+          "pearson_r_value_vs_shap": -0.4333336045261736
+        },
+        "medium": {
+          "mean_abs_shap": 0.025706014879852357,
+          "mean_signed_shap": -0.0002074804842851276,
+          "pearson_r_value_vs_shap": -0.005605604605263693
+        },
+        "high": {
+          "mean_abs_shap": 0.04628419950377616,
+          "mean_signed_shap": -0.02516925903373596,
+          "pearson_r_value_vs_shap": 0.5619900741390261
+        }
+      }
+    },
+    {
+      "feature": "minute_of_day",
+      "mean_abs_shap": 0.024461080982727784,
+      "share_pct": 6.54,
+      "group": "traffic_signal",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.031899014299607883,
+          "mean_signed_shap": 0.0008359084018074943,
+          "pearson_r_value_vs_shap": -0.732210902914276
+        },
+        "medium": {
+          "mean_abs_shap": 0.026124731198536102,
+          "mean_signed_shap": 0.0019880594199572312,
+          "pearson_r_value_vs_shap": 0.8570006755730027
+        },
+        "high": {
+          "mean_abs_shap": 0.015359497450039363,
+          "mean_signed_shap": -0.0028239678217641118,
+          "pearson_r_value_vs_shap": -0.01175632461441628
+        }
+      }
+    },
+    {
+      "feature": "hour_cos",
+      "mean_abs_shap": 0.024121676436754506,
+      "share_pct": 6.44,
+      "group": "traffic_signal",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.03241340960830063,
+          "mean_signed_shap": -1.4426068921952435e-05,
+          "pearson_r_value_vs_shap": 0.9074156482263788
+        },
+        "medium": {
+          "mean_abs_shap": 0.012539938399242615,
+          "mean_signed_shap": 0.006500312774659037,
+          "pearson_r_value_vs_shap": -0.34774653335589134
+        },
+        "high": {
+          "mean_abs_shap": 0.02741168130272027,
+          "mean_signed_shap": -0.006485886705736989,
+          "pearson_r_value_vs_shap": -0.9544346634312542
+        }
+      }
+    },
+    {
+      "feature": "total_count_roll3_std",
+      "mean_abs_shap": 0.023261091294739633,
+      "share_pct": 6.22,
+      "group": "traffic_signal",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.028705267448628877,
+          "mean_signed_shap": 0.01497052764269756,
+          "pearson_r_value_vs_shap": -0.4871501981754512
+        },
+        "medium": {
+          "mean_abs_shap": 0.017568163866662982,
+          "mean_signed_shap": 0.00023410037763059812,
+          "pearson_r_value_vs_shap": 0.08154034155131175
+        },
+        "high": {
+          "mean_abs_shap": 0.023509842568927034,
+          "mean_signed_shap": -0.01520462802032773,
+          "pearson_r_value_vs_shap": 0.6611197870419621
+        }
+      }
+    },
+    {
+      "feature": "hour_of_day",
+      "mean_abs_shap": 0.01777876652285459,
+      "share_pct": 4.75,
+      "group": "traffic_signal",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.022576908848840213,
+          "mean_signed_shap": 0.0018293689220581753,
+          "pearson_r_value_vs_shap": -0.7596550389833804
+        },
+        "medium": {
+          "mean_abs_shap": 0.017040671302046322,
+          "mean_signed_shap": 0.00036779692713701396,
+          "pearson_r_value_vs_shap": 0.8851234116046259
+        },
+        "high": {
+          "mean_abs_shap": 0.013718719417677236,
+          "mean_signed_shap": -0.0021971658491946756,
+          "pearson_r_value_vs_shap": 0.07133944158166446
+        }
+      }
+    },
+    {
+      "feature": "Vehicles_lag3",
+      "mean_abs_shap": 0.015268549349403318,
+      "share_pct": 4.08,
+      "group": "traffic_signal",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.021233628049826796,
+          "mean_signed_shap": 0.00787271451903606,
+          "pearson_r_value_vs_shap": -0.5205307481740864
+        },
+        "medium": {
+          "mean_abs_shap": 0.008491684109094991,
+          "mean_signed_shap": -0.0020088048196213546,
+          "pearson_r_value_vs_shap": 0.04213697326568823
+        },
+        "high": {
+          "mean_abs_shap": 0.01608033588928817,
+          "mean_signed_shap": -0.005863909699414473,
+          "pearson_r_value_vs_shap": 0.6497038321690201
+        }
+      }
+    },
+    {
+      "feature": "n_source_files",
+      "mean_abs_shap": 0.014049195956319774,
+      "share_pct": 3.75,
+      "group": "bookkeeping",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.018480910402113256,
+          "mean_signed_shap": 0.008111837431656102,
+          "pearson_r_value_vs_shap": -0.477709889066272
+        },
+        "medium": {
+          "mean_abs_shap": 0.006044222955072148,
+          "mean_signed_shap": -0.0019868481267479596,
+          "pearson_r_value_vs_shap": -0.13541836262058815
+        },
+        "high": {
+          "mean_abs_shap": 0.017622454511773918,
+          "mean_signed_shap": -0.006124989304908007,
+          "pearson_r_value_vs_shap": 0.5285843553644097
+        }
+      }
+    },
+    {
+      "feature": "total_count_lag3",
+      "mean_abs_shap": 0.013687619380198838,
+      "share_pct": 3.66,
+      "group": "traffic_signal",
+      "per_class": {
+        "low": {
+          "mean_abs_shap": 0.01756135933802041,
+          "mean_signed_shap": 0.005243626588175403,
+          "pearson_r_value_vs_shap": -0.5513285420690776
+        },
+        "medium": {
+          "mean_abs_shap": 0.0071022313702681,
+          "mean_signed_shap": 8.634606243180022e-05,
+          "pearson_r_value_vs_shap": -0.13536289803431456
+        },
+        "high": {
+          "mean_abs_shap": 0.016399267432308004,
+          "mean_signed_shap": -0.005329972650607008,
+          "pearson_r_value_vs_shap": 0.6595438016372546
+        }
+      }
+    }
+  ],
+  "per_class_top": {
+    "low": [
+      {
+        "feature": "total_count_roll3_mean",
+        "mean_abs_shap": 0.0636157345041863,
+        "mean_signed_shap": 0.02539138500086616,
+        "direction": "mendorong ke low"
+      },
+      {
+        "feature": "Vehicles_lag2",
+        "mean_abs_shap": 0.0555412425026418,
+        "mean_signed_shap": 0.025376739518021392,
+        "direction": "mendorong ke low"
+      },
+      {
+        "feature": "total_count_lag2",
+        "mean_abs_shap": 0.054791603770625114,
+        "mean_signed_shap": 0.015950514758949704,
+        "direction": "mendorong ke low"
+      },
+      {
+        "feature": "hour_cos",
+        "mean_abs_shap": 0.03241340960830063,
+        "mean_signed_shap": -1.4426068921952435e-05,
+        "direction": "menjauhkan dari low"
+      },
+      {
+        "feature": "minute_of_day",
+        "mean_abs_shap": 0.031899014299607883,
+        "mean_signed_shap": 0.0008359084018074943,
+        "direction": "mendorong ke low"
+      },
+      {
+        "feature": "total_count_roll3_std",
+        "mean_abs_shap": 0.028705267448628877,
+        "mean_signed_shap": 0.01497052764269756,
+        "direction": "mendorong ke low"
+      },
+      {
+        "feature": "hour_of_day",
+        "mean_abs_shap": 0.022576908848840213,
+        "mean_signed_shap": 0.0018293689220581753,
+        "direction": "mendorong ke low"
+      },
+      {
+        "feature": "Vehicles_lag3",
+        "mean_abs_shap": 0.021233628049826796,
+        "mean_signed_shap": 0.00787271451903606,
+        "direction": "mendorong ke low"
+      },
+      {
+        "feature": "n_source_files",
+        "mean_abs_shap": 0.018480910402113256,
+        "mean_signed_shap": 0.008111837431656102,
+        "direction": "mendorong ke low"
+      },
+      {
+        "feature": "total_count_lag3",
+        "mean_abs_shap": 0.01756135933802041,
+        "mean_signed_shap": 0.005243626588175403,
+        "direction": "mendorong ke low"
+      }
+    ],
+    "medium": [
+      {
+        "feature": "total_count_lag2",
+        "mean_abs_shap": 0.026184947048558973,
+        "mean_signed_shap": -0.0012462045975629513,
+        "direction": "menjauhkan dari medium"
+      },
+      {
+        "feature": "minute_of_day",
+        "mean_abs_shap": 0.026124731198536102,
+        "mean_signed_shap": 0.0019880594199572312,
+        "direction": "mendorong ke medium"
+      },
+      {
+        "feature": "Vehicles_lag2",
+        "mean_abs_shap": 0.025706014879852357,
+        "mean_signed_shap": -0.0002074804842851276,
+        "direction": "menjauhkan dari medium"
+      },
+      {
+        "feature": "total_count_roll3_mean",
+        "mean_abs_shap": 0.01909021400943106,
+        "mean_signed_shap": -0.008146608085917896,
+        "direction": "menjauhkan dari medium"
+      },
+      {
+        "feature": "total_count_roll3_std",
+        "mean_abs_shap": 0.017568163866662982,
+        "mean_signed_shap": 0.00023410037763059812,
+        "direction": "mendorong ke medium"
+      },
+      {
+        "feature": "hour_of_day",
+        "mean_abs_shap": 0.017040671302046322,
+        "mean_signed_shap": 0.00036779692713701396,
+        "direction": "mendorong ke medium"
+      },
+      {
+        "feature": "n_frames",
+        "mean_abs_shap": 0.0130869328265941,
+        "mean_signed_shap": 0.0033161289190509974,
+        "direction": "mendorong ke medium"
+      },
+      {
+        "feature": "hour_cos",
+        "mean_abs_shap": 0.012539938399242615,
+        "mean_signed_shap": 0.006500312774659037,
+        "direction": "mendorong ke medium"
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.01157341134142146,
+        "mean_signed_shap": 0.0010999521757787023,
+        "direction": "mendorong ke medium"
+      },
+      {
+        "feature": "Vehicles_lag1",
+        "mean_abs_shap": 0.009890850217937343,
+        "mean_signed_shap": -0.0033875925411646843,
+        "direction": "menjauhkan dari medium"
+      }
+    ],
+    "high": [
+      {
+        "feature": "total_count_roll3_mean",
+        "mean_abs_shap": 0.055636759953292696,
+        "mean_signed_shap": -0.017244776914947278,
+        "direction": "menjauhkan dari high"
+      },
+      {
+        "feature": "total_count_lag2",
+        "mean_abs_shap": 0.049112130870603295,
+        "mean_signed_shap": -0.014704310161386184,
+        "direction": "menjauhkan dari high"
+      },
+      {
+        "feature": "Vehicles_lag2",
+        "mean_abs_shap": 0.04628419950377616,
+        "mean_signed_shap": -0.02516925903373596,
+        "direction": "menjauhkan dari high"
+      },
+      {
+        "feature": "hour_cos",
+        "mean_abs_shap": 0.02741168130272027,
+        "mean_signed_shap": -0.006485886705736989,
+        "direction": "menjauhkan dari high"
+      },
+      {
+        "feature": "total_count_roll3_std",
+        "mean_abs_shap": 0.023509842568927034,
+        "mean_signed_shap": -0.01520462802032773,
+        "direction": "menjauhkan dari high"
+      },
+      {
+        "feature": "n_source_files",
+        "mean_abs_shap": 0.017622454511773918,
+        "mean_signed_shap": -0.006124989304908007,
+        "direction": "menjauhkan dari high"
+      },
+      {
+        "feature": "n_frames",
+        "mean_abs_shap": 0.017506159217995674,
+        "mean_signed_shap": -0.004503757433126061,
+        "direction": "menjauhkan dari high"
+      },
+      {
+        "feature": "total_count_lag3",
+        "mean_abs_shap": 0.016399267432308004,
+        "mean_signed_shap": -0.005329972650607008,
+        "direction": "menjauhkan dari high"
+      },
+      {
+        "feature": "Vehicles_lag3",
+        "mean_abs_shap": 0.01608033588928817,
+        "mean_signed_shap": -0.005863909699414473,
+        "direction": "menjauhkan dari high"
+      },
+      {
+        "feature": "minute_of_day",
+        "mean_abs_shap": 0.015359497450039363,
+        "mean_signed_shap": -0.0028239678217641118,
+        "direction": "menjauhkan dari high"
+      }
+    ]
+  },
+  "class_unique_top_features": {
+    "low": [],
+    "medium": [
+      "Vehicles_lag1",
+      "hour_sin"
+    ],
+    "high": []
+  },
+  "group_shares": {
+    "traffic_signal_pct": 91.46,
+    "bookkeeping_pct": 8.54,
+    "bookkeeping_columns": [
+      "pos_in_episode",
+      "gap_to_prev_min",
+      "n_frames",
+      "n_source_files",
+      "n_sessions"
+    ],
+    "bookkeeping_pct_per_class": {
+      "low": 6.73,
+      "medium": 9.35,
+      "high": 10.1
+    },
+    "rf_impurity_bookkeeping_pct": 10.66,
+    "verdict": "aman (<15%)"
+  },
+  "dependence": {
+    "features": [
+      "total_count_roll3_mean",
+      "total_count_lag2",
+      "Vehicles_lag2",
+      "minute_of_day",
+      "hour_cos"
+    ],
+    "stats": {
+      "total_count_roll3_mean": {
+        "low": {
+          "pearson_r": -0.5380606682606511,
+          "shap_min": -0.06377349521353848,
+          "shap_max": 0.1158396122741572
+        },
+        "medium": {
+          "pearson_r": 0.11700659240226294,
+          "shap_min": -0.04706122344824853,
+          "shap_max": 0.06017616230633684
+        },
+        "high": {
+          "pearson_r": 0.5805625766496884,
+          "shap_min": -0.10144021529352185,
+          "shap_max": 0.06980378850434107
+        }
+      },
+      "total_count_lag2": {
+        "low": {
+          "pearson_r": -0.4740807170445336,
+          "shap_min": -0.06172023223768675,
+          "shap_max": 0.1037828684766304
+        },
+        "medium": {
+          "pearson_r": -0.07147934830645791,
+          "shap_min": -0.055600128439892864,
+          "shap_max": 0.07249458734483961
+        },
+        "high": {
+          "pearson_r": 0.577066794516069,
+          "shap_min": -0.08913281824115261,
+          "shap_max": 0.0909424793301947
+        }
+      },
+      "Vehicles_lag2": {
+        "low": {
+          "pearson_r": -0.4333336045261736,
+          "shap_min": -0.06532890611470228,
+          "shap_max": 0.0944228745306999
+        },
+        "medium": {
+          "pearson_r": -0.005605604605263693,
+          "shap_min": -0.051459076214524,
+          "shap_max": 0.07644302827094586
+        },
+        "high": {
+          "pearson_r": 0.5619900741390261,
+          "shap_min": -0.08797297020405626,
+          "shap_max": 0.09538305650093021
+        }
+      },
+      "minute_of_day": {
+        "low": {
+          "pearson_r": -0.732210902914276,
+          "shap_min": -0.05130749016115764,
+          "shap_max": 0.07264051848640429
+        },
+        "medium": {
+          "pearson_r": 0.8570006755730027,
+          "shap_min": -0.05871572427381634,
+          "shap_max": 0.06919040327543051
+        },
+        "high": {
+          "pearson_r": -0.01175632461441628,
+          "shap_min": -0.060870890563996465,
+          "shap_max": 0.03575148580173639
+        }
+      },
+      "hour_cos": {
+        "low": {
+          "pearson_r": 0.9074156482263788,
+          "shap_min": -0.09703018474430845,
+          "shap_max": 0.06205244560379211
+        },
+        "medium": {
+          "pearson_r": -0.34774653335589134,
+          "shap_min": -0.016061664856968562,
+          "shap_max": 0.07364268919031772
+        },
+        "high": {
+          "pearson_r": -0.9544346634312542,
+          "shap_min": -0.07518005605528882,
+          "shap_max": 0.04807370986991011
+        }
+      }
+    },
+    "files": {
+      "total_count_roll3_mean": "shap_dependence_total_count_roll3_mean.png",
+      "total_count_lag2": "shap_dependence_total_count_lag2.png",
+      "Vehicles_lag2": "shap_dependence_Vehicles_lag2.png",
+      "minute_of_day": "shap_dependence_minute_of_day.png",
+      "hour_cos": "shap_dependence_hour_cos.png"
+    }
+  },
+  "local_examples": {
+    "low": {
+      "test_index": 99,
+      "confidence": 0.9949922545950216,
+      "base_value": 0.33332866068111944,
+      "sum_shap": 0.6616635939139053,
+      "location": "Roja - Autoosta",
+      "target_time": "2019-06-25T02:45:00.000000000",
+      "top_contributions": [
+        {
+          "feature": "total_count_roll3_mean",
+          "value": 0.6666666666666666,
+          "shap": 0.10865814224999569
+        },
+        {
+          "feature": "Vehicles_lag2",
+          "value": 1.0,
+          "shap": 0.07681814754350524
+        },
+        {
+          "feature": "total_count_lag2",
+          "value": 1.0,
+          "shap": 0.07537736582577086
+        },
+        {
+          "feature": "minute_of_day",
+          "value": 160.0,
+          "shap": 0.06569314213667968
+        },
+        {
+          "feature": "total_count_roll3_std",
+          "value": 0.5773502691896251,
+          "shap": 0.05021273284462089
+        },
+        {
+          "feature": "hour_of_day",
+          "value": 2.0,
+          "shap": 0.045995542853928206
+        },
+        {
+          "feature": "hour_cos",
+          "value": 0.766044443118978,
+          "shap": 0.03867627972650847
+        },
+        {
+          "feature": "n_source_files",
+          "value": 1.0,
+          "shap": 0.02957854780299515
+        },
+        {
+          "feature": "Vehicles_lag3",
+          "value": 1.0,
+          "shap": 0.02944549395290843
+        },
+        {
+          "feature": "total_count_lag3",
+          "value": 1.0,
+          "shap": 0.026442072263421986
+        },
+        {
+          "feature": "total_count_lag1",
+          "value": 0.0,
+          "shap": 0.0242421514003712
+        },
+        {
+          "feature": "Vehicles_lag1",
+          "value": 0.0,
+          "shap": 0.023556175707350333
+        }
+      ]
+    },
+    "medium": {
+      "test_index": 117,
+      "confidence": 0.6862829046151233,
+      "base_value": 0.3331099794202642,
+      "sum_shap": 0.35317292519486165,
+      "location": "Roja - Maxima",
+      "target_time": "2019-09-10T14:35:00.000000000",
+      "top_contributions": [
+        {
+          "feature": "total_count_lag2",
+          "value": 10.0,
+          "shap": 0.06174371238810661
+        },
+        {
+          "feature": "Vehicles_lag2",
+          "value": 5.0,
+          "shap": 0.059781550352305916
+        },
+        {
+          "feature": "total_count_roll3_std",
+          "value": 5.131601439446884,
+          "shap": 0.03893458945539694
+        },
+        {
+          "feature": "n_frames",
+          "value": 7634.0,
+          "shap": 0.038509940396768326
+        },
+        {
+          "feature": "total_count_lag1",
+          "value": 20.0,
+          "shap": 0.024037538765180604
+        },
+        {
+          "feature": "Vehicles_lag1",
+          "value": 15.0,
+          "shap": 0.021468327372763944
+        },
+        {
+          "feature": "minute_of_day",
+          "value": 870.0,
+          "shap": 0.014561738006230344
+        },
+        {
+          "feature": "Bicycles_ratio",
+          "value": 0.0714285714285714,
+          "shap": 0.014100710755434393
+        },
+        {
+          "feature": "n_source_files",
+          "value": 10.0,
+          "shap": -0.013384118570764558
+        },
+        {
+          "feature": "Vehicles_ratio",
+          "value": 0.8571428571428571,
+          "shap": 0.01116196526450822
+        },
+        {
+          "feature": "Vehicles",
+          "value": 12.0,
+          "shap": 0.010973029602155772
+        },
+        {
+          "feature": "total_count_lag3",
+          "value": 13.0,
+          "shap": 0.010535323047139607
+        }
+      ]
+    },
+    "high": {
+      "test_index": 106,
+      "confidence": 0.8170666724622713,
+      "base_value": 0.33356135989861685,
+      "sum_shap": 0.4835053125636548,
+      "location": "Roja - Autoosta",
+      "target_time": "2019-12-01T12:00:00.000000000",
+      "top_contributions": [
+        {
+          "feature": "Vehicles_lag2",
+          "value": 69.0,
+          "shap": 0.07736939175804645
+        },
+        {
+          "feature": "total_count_lag2",
+          "value": 72.0,
+          "shap": 0.07108369486644033
+        },
+        {
+          "feature": "total_count_roll3_mean",
+          "value": 70.0,
+          "shap": 0.06980378850434107
+        },
+        {
+          "feature": "n_frames",
+          "value": 1100.0,
+          "shap": 0.04794556590262101
+        },
+        {
+          "feature": "minute_of_day",
+          "value": 715.0,
+          "shap": 0.03575148580173639
+        },
+        {
+          "feature": "Vehicles_lag3",
+          "value": 62.0,
+          "shap": 0.03085609251011314
+        },
+        {
+          "feature": "hour_cos",
+          "value": -0.9997620270799092,
+          "shap": 0.030844794339960492
+        },
+        {
+          "feature": "Vehicles_lag1",
+          "value": 59.0,
+          "shap": 0.027601707566419977
+        },
+        {
+          "feature": "hour_of_day",
+          "value": 11.0,
+          "shap": 0.025403712267848818
+        },
+        {
+          "feature": "total_count_lag1",
+          "value": 63.0,
+          "shap": 0.02380814270457177
+        },
+        {
+          "feature": "total_count_lag3",
+          "value": 75.0,
+          "shap": 0.020162058588877596
+        },
+        {
+          "feature": "n_source_files",
+          "value": 55.0,
+          "shap": 0.0174317926854941
+        }
+      ]
+    }
+  },
+  "figures": {
+    "global": "shap_summary_global.png",
+    "per_class": "shap_summary_perclass.png",
+    "dependence": [
+      "shap_dependence_total_count_roll3_mean.png",
+      "shap_dependence_total_count_lag2.png",
+      "shap_dependence_Vehicles_lag2.png",
+      "shap_dependence_minute_of_day.png",
+      "shap_dependence_hour_cos.png"
+    ],
+    "local": {
+      "low": "shap_local_low.png",
+      "medium": "shap_local_medium.png",
+      "high": "shap_local_high.png"
+    }
+  }
+}
